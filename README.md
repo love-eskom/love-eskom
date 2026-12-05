@@ -65,6 +65,10 @@ Diploma in Computer Science (Extended) · In Progress
 - Cisco Networking Academy — Introduction to Networks
 - Cisco — Introduction to Cybersecurity
 - FNB App Academy — Full Stack Development
+* **Fortinet NSE 2 Certified in Cybersecurity** · Fortinet 
+* **Fortinet Cybersecurity and Cloud Fundamentals 1.0 (NSE 1)** · Fortinet 
+* **CCNA: Introduction to Networks** · Cisco Networking Academy
+* **Introduction to Cybersecurity** · Cisco Networking Academy 
 
 ---
 
